@@ -1,8 +1,8 @@
 const videos = [
- {file:'longvideo1.mp4',title:'Football — Long Form',category:'football',type:'long',cls:'v-long1',anim:'wipe',speed:.05},
- {file:'reel1.mp4',title:'Football Reel 01',category:'football',type:'reel',cls:'v-reel1',anim:'drop',speed:.1},
- {file:'reel2.mp4',title:'Football Reel 02',category:'football',type:'reel',cls:'v-reel2',anim:'flip',speed:.15},
- {file:'longvideo2.mp4',title:'Pharma — Long Form',category:'pharma',type:'long',cls:'v-long2',anim:'iris',speed:.2},
+ {file:'longvideo1.mp4',poster:'poster-longvideo1.jpg',title:'Football — Long Form',category:'football',type:'long',cls:'v-long1',anim:'wipe',speed:.05},
+ {file:'reel1.mp4',poster:'poster-reel1.jpg',title:'Football Reel 01',category:'football',type:'reel',cls:'v-reel1',anim:'drop',speed:.1},
+ {file:'reel2.mp4',poster:'poster-reel2.jpg',title:'Football Reel 02',category:'football',type:'reel',cls:'v-reel2',anim:'flip',speed:.15},
+ {file:'longvideo2.mp4',poster:'poster-longvideo2.jpg',title:'Pharma — Long Form',category:'pharma',type:'long',cls:'v-long2',anim:'iris',speed:.2},
  {file:'reel3.mp4',poster:'reel3-poster.jpg',title:'Football Reel 03',category:'football',type:'reel',cls:'v-reel3',anim:'spin',speed:.25},
  {file:'reel4.mp4',poster:'reel4-poster.jpg',title:'Football Reel 04',category:'football',type:'reel',cls:'v-reel4',anim:'zoom',speed:.3},
  {file:'Webpromo.mp4',poster:'webpromo-poster.jpg',title:'Website Promo',category:'web',type:'long',cls:'v-webpromo',anim:'left',speed:.35},
@@ -51,6 +51,7 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
     });
   });
 }
+
 
 
 
