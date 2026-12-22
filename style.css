@@ -37,3 +37,45 @@ body,header,.hero,footer{background:var(--beige);color:var(--burgundy-dark)}head
 /* Restore original SE watermark position */
 .hero .stamp{top:33%;bottom:auto;right:14vw;opacity:.08}
 @media(max-width:700px){.hero .stamp{top:39%;bottom:auto;right:7vw;opacity:.08}}
+/* Balanced, lifted tool cards with a clear contrasting section */
+#skills .tools-row{grid-column:1/-1;width:100%;margin:48px 0 0;padding:34px clamp(18px,4vw,56px) 40px;background:#e8d9c0;border:1px solid #c8a97e;border-radius:8px;color:#2a060e;box-shadow:0 16px 36px #12020724}
+#skills .tools-row>.eyebrow{margin:0 0 24px;color:#5a0f1f!important;font-size:12px;font-weight:800;letter-spacing:3px}
+#skills .tool-grid{width:min(100%,760px);margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px);perspective:1000px}
+#skills .tool-grid article{min-width:0}
+#skills .tool-grid article .card{box-sizing:border-box;width:100%;height:220px;min-height:220px;padding:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;background:linear-gradient(145deg,#3b101b,#26060d);border:1px solid #7e4e54;border-radius:10px;color:#f6ead8;box-shadow:0 12px 0 #1a0409,0 18px 26px #2a060e2b;transform:translateY(0) rotateX(0);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+#skills .tool-grid article .card:hover{transform:translateY(-7px) rotateX(3deg);box-shadow:0 18px 0 #1a0409,0 27px 34px #2a060e35;border-color:#c8a97e}
+#skills .tool-grid article .card img{display:block;width:66px;height:66px;object-fit:contain;flex:0 0 auto;border-radius:8px}
+#skills .tool-grid article .card h3{margin:0;color:#f6ead8;font-size:clamp(18px,2vw,22px);line-height:1.2;text-align:center}
+@media(max-width:700px){#skills .tools-row{margin-top:34px;padding:25px 16px 30px}#skills .tool-grid{gap:14px}#skills .tool-grid article .card{height:180px;min-height:180px;padding:16px;gap:14px}#skills .tool-grid article .card img{width:54px;height:54px}#skills .tool-grid article .card h3{font-size:17px}}
+/* Remove card frames; put the dimensional treatment on the media itself */
+#skills .tool-grid article .card{background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;padding:22px 10px;transition:transform .35s ease}
+#skills .tool-grid article .card:hover{transform:translateY(-5px);box-shadow:none;border-color:transparent}
+#skills .tool-grid article .card img{border:0;border-radius:12px;filter:drop-shadow(0 3px 0 #8b6b52) drop-shadow(0 7px 5px #2a060e55);transition:transform .35s ease,filter .35s ease}
+#skills .tool-grid article .card:hover img{transform:perspective(300px) rotateY(-12deg) rotateX(8deg) translateY(-4px);filter:drop-shadow(4px 7px 0 #8b6b52) drop-shadow(8px 13px 8px #2a060e66)}
+#skills .tools-row{box-shadow:none}
+#skills .tool-grid{perspective:900px}
+.work .video-card .card{background:transparent;border:0;border-radius:0;overflow:visible;box-shadow:none;transform:perspective(1000px) rotateY(0) translateZ(0);transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .45s}
+.work .video-card .card:hover{transform:perspective(1000px) rotateY(-2deg) translateY(-6px) translateZ(12px);filter:drop-shadow(0 15px 14px #2a060e35)}
+.work .video-card video{border:0;border-radius:0;box-shadow:0 8px 18px #2a060e22;transition:box-shadow .4s,transform .4s}
+.work .video-card .card:hover video{box-shadow:0 18px 30px #2a060e35}
+@media(max-width:700px){.work .video-card .card:hover{transform:translateY(-3px)}}
+.work .video-card .card,#skills .tool-grid article .card{transform-style:preserve-3d;will-change:transform;transition:transform .18s ease-out,filter .35s ease;background-image:radial-gradient(circle at var(--glow-x,50%) var(--glow-y,50%),#ffffff16,transparent 42%)}
+.work .video-card video,#skills .tool-grid article .card img{transform:translateZ(16px)}
+@media(hover:none){.work .video-card .card,#skills .tool-grid article .card{will-change:auto}}
+/* The DaVinci source artwork contains its own rounded frame; display only the mark crop. */
+#skills .tool-grid article .card img[src*="davinci"]{border:0!important;border-radius:0!important;box-shadow:none!important;filter:drop-shadow(0 8px 8px #2a060e55);object-fit:contain}
+#skills .tool-grid article .card img{outline:0!important}
+/* Tools section: no beige panel or card frames; logos remain untouched */
+#skills .tools-row{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:34px 0 10px!important;color:#e8d9c0!important}
+#skills .tools-row>.eyebrow{color:#e8d9c0!important}
+#skills .tool-grid{width:min(100%,760px);gap:clamp(28px,6vw,72px)}
+#skills .tool-grid article .card{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:20px 10px!important;min-height:180px!important}
+#skills .tool-grid article .card:hover{background:transparent!important;box-shadow:none!important;border:0!important}
+#skills .tool-grid article .card img[src*="davinci"]{content:url('davincilogo.png');width:88px;height:88px;object-fit:contain;border-radius:0!important;filter:drop-shadow(0 8px 9px #10020755)!important}
+#skills .tool-grid article .card img[src*="cupcut"]{width:88px;height:88px;object-fit:contain;border-radius:0!important;filter:drop-shadow(0 8px 9px #10020755)!important}
+#skills .tool-grid article .card h3{color:#e8d9c0!important}
+/* Large translucent SE monogram in the open right side of the hero */
+.hero .stamp{position:absolute;top:27%;right:12%;bottom:auto;z-index:0;color:rgba(90,15,31,.09);font-size:clamp(190px,22vw,300px);letter-spacing:-.1em;line-height:.78;pointer-events:none}
+.hero .stamp small{display:block;margin-top:18px;color:rgba(90,15,31,.38);font-size:11px;letter-spacing:3px}
+@media(max-width:700px){.hero .stamp{top:30%;right:7%;font-size:clamp(120px,32vw,190px);color:rgba(90,15,31,.09)}.hero .stamp small{font-size:8px;margin-top:10px}}
+.v-webpromo{grid-column:3/11}.work.filtered .v-webpromo{grid-column:span 4}@media(max-width:700px){.v-webpromo{grid-column:1/-1}.services>.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
