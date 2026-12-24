@@ -2,13 +2,14 @@ const videos = [
  {file:'longvideo1.mp4',poster:'poster-longvideo1.jpg',title:'Football — Long Form',category:'football',type:'long',cls:'v-long1',anim:'wipe',speed:.05},
  {file:'reel1.mp4',poster:'poster-reel1.jpg',title:'Football Reel 01',category:'football',type:'reel',cls:'v-reel1',anim:'drop',speed:.1},
  {file:'reel2.mp4',poster:'poster-reel2.jpg',title:'Football Reel 02',category:'football',type:'reel',cls:'v-reel2',anim:'flip',speed:.15},
+ {file:'fullmotion1.mp4',poster:'fullmotion1-poster.jpg',title:'Motion Graphics — Full Process',category:'motion',type:'long',cls:'v-fullmotion',anim:'right',speed:.18},
  {file:'longvideo2.mp4',poster:'poster-longvideo2.jpg',title:'Pharma — Long Form',category:'pharma',type:'long',cls:'v-long2',anim:'iris',speed:.2},
  {file:'reel3.mp4',poster:'reel3-poster.jpg',title:'Football Reel 03',category:'football',type:'reel',cls:'v-reel3',anim:'spin',speed:.25},
  {file:'reel4.mp4',poster:'reel4-poster.jpg',title:'Football Reel 04',category:'football',type:'reel',cls:'v-reel4',anim:'zoom',speed:.3},
  {file:'Webpromo.mp4',poster:'webpromo-poster.jpg',title:'Website Promo',category:'web',type:'long',cls:'v-webpromo',anim:'left',speed:.35},
 ];
 const work=document.querySelector('#work');
-work.innerHTML='<div class="work-heading"><div><p class="eyebrow">SELECTED WORK / PORTFOLIO</p><h2 class="glitch" data-text="Selected cuts">Selected cuts</h2></div><div class="filters"><button class="active" data-filter="all">All</button><button data-filter="football">Football</button><button data-filter="pharma">Pharma</button><button data-filter="web">Web</button></div></div><div class="work"></div>';
+work.innerHTML='<div class="work-heading"><div><p class="eyebrow">SELECTED WORK / PORTFOLIO</p><h2 class="glitch" data-text="Selected cuts">Selected cuts</h2></div><div class="filters"><button class="active" data-filter="all">All</button><button data-filter="football">Football</button><button data-filter="pharma">Pharma</button><button data-filter="web">Web</button><button data-filter="motion">Motion</button></div></div><div class="work"></div>';
 const grid=work.querySelector('.work');let activeVideo=null;
 for(const item of videos){const outer=document.createElement('div');outer.className=`video-card ${item.cls}`;outer.dataset.anim=item.anim;outer.dataset.category=item.category;outer.dataset.speed=item.speed;const anim=document.createElement('div');anim.className='anim';const card=document.createElement('div');card.className='card';const video=document.createElement('video');video.src=item.file;if(item.poster)video.poster=item.poster;video.preload='metadata';video.controls=true;video.playsInline=true;video.setAttribute('webkit-playsinline','');video.muted=true;video.addEventListener('play',()=>{if(activeVideo&&activeVideo!==video)activeVideo.pause();activeVideo=video});const meta=document.createElement('div');meta.className='meta';meta.innerHTML=`<div><h3>${item.title}</h3><p>${item.category.toUpperCase()}</p></div><span class="play">▶ PLAY</span>`;card.append(video,meta);anim.append(card);outer.append(anim);grid.append(outer)}
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelector('.filters .active')?.classList.remove('active');b.classList.add('active');activeVideo?.pause();activeVideo=null;work.classList.toggle('filtered',b.dataset.filter!=='all');document.querySelectorAll('.video-card').forEach(c=>{c.hidden=b.dataset.filter!=='all'&&c.dataset.category!==b.dataset.filter})});
@@ -51,6 +52,7 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
     });
   });
 }
+
 
 
 
