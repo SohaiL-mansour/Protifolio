@@ -80,3 +80,10 @@ body,header,.hero,footer{background:var(--beige);color:var(--burgundy-dark)}head
 @media(max-width:700px){.hero .stamp{top:30%;right:7%;font-size:clamp(120px,32vw,190px);color:rgba(90,15,31,.09)}.hero .stamp small{font-size:8px;margin-top:10px}}
 .v-webpromo{grid-column:3/11}.work.filtered .v-webpromo{grid-column:span 4}@media(max-width:700px){.v-webpromo{grid-column:1/-1}.services>.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .logo img{display:block;width:116px;height:54px;object-fit:contain}.v-fullmotion{grid-column:2/12}.work.filtered .v-fullmotion{grid-column:span 4}@media(max-width:700px){.logo img{width:88px;height:44px}.v-fullmotion{grid-column:1/-1}}
+#contact .contacts a{gap:9px}
+#contact .contacts a .contact-icon{display:block;width:30px;height:30px;margin-bottom:3px;fill:none;stroke:#5a0f1f;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#contact .contacts a .contact-icon .insta-dot{fill:#c8a97e;stroke:#5a0f1f}
+#contact .contacts a span{font-size:21px;font-weight:700;color:#5a0f1f}
+#contact .contacts a small{font-size:15px;color:#6a3040}
+#contact .contacts a:hover .contact-icon{transform:translateY(-2px);stroke:#8a3442}
+@media(max-width:700px){#contact .contacts a .contact-icon{width:27px;height:27px}#contact .contacts a span{font-size:19px}#contact .contacts a small{font-size:14px}}
