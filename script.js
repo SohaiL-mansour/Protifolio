@@ -1,7 +1,7 @@
 const videos = [
  {file:'longvideo1.mp4',poster:'poster-longvideo1.jpg',title:'Football — Long Form',category:'football',type:'long',cls:'v-long1',anim:'wipe',speed:.05},
  {file:'reel1.mp4',poster:'poster-reel1.jpg',title:'Football Reel 01',category:'football',type:'reel',cls:'v-reel1',anim:'drop',speed:.1},
- {file:'Ney story.mp4',poster:'neystory-poster.jpg',title:'Neymar Story',category:'football',type:'long',cls:'v-neystory',anim:'flip',speed:.12},
+ {file:'Neymar-story-web.mp4',poster:'neystory-poster.jpg',title:'Neymar Story',category:'football',type:'long',cls:'v-neystory',anim:'flip',speed:.12},
  {file:'reel2.mp4',poster:'poster-reel2.jpg',title:'Football Reel 02',category:'football',type:'reel',cls:'v-reel2',anim:'flip',speed:.15},
  {file:'fullmotion1.mp4',poster:'fullmotion1-poster.jpg',title:'Motion Graphics — Full Process',category:'motion',type:'long',cls:'v-fullmotion',anim:'right',speed:.18},
  {file:'longvideo2.mp4',poster:'poster-longvideo2.jpg',title:'Pharma — Long Form',category:'pharma',type:'long',cls:'v-long2',anim:'iris',speed:.2},
@@ -53,6 +53,7 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
     });
   });
 }
+
 
 
 
