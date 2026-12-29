@@ -97,3 +97,8 @@ html[dir="rtl"] body{direction:rtl}html[dir="rtl"] .hero,html[dir="rtl"] .sectio
 .hero .stamp{display:none}
 .hero h1 .word{display:inline-block;white-space:nowrap}
 @media(max-width:768px){.hero{background-position:68% center;background-image:linear-gradient(90deg,rgba(234,217,192,.99) 0%,rgba(234,217,192,.94) 42%,rgba(234,217,192,.7) 72%,rgba(234,217,192,.35) 100%),url("bg section1.jpeg")}}
+/* Hero readability refinements */
+header nav a{color:#4F0013!important}
+.hero-foot span{display:inline-block;padding:7px 10px;background:rgba(234,217,192,.94);color:#4F0013;border-radius:3px;letter-spacing:1px}
+.hero h1 .word,.hero h1 .word:last-child{margin-right:0}
+@media(max-width:700px){.hero h1 .word{margin-right:0}.hero-foot span{padding:5px 7px}}
