@@ -92,3 +92,8 @@ html[dir="rtl"] body{direction:rtl}html[dir="rtl"] .hero,html[dir="rtl"] .sectio
 /* Pair the first two reels on the same desktop row */
 @media(min-width:701px){.work .v-reel1{grid-column:2/7;grid-row:3;margin-top:0;rotate:-2deg}.work .v-reel2{grid-column:7/12;grid-row:3;margin-top:0;rotate:2deg}}
 @media(max-width:700px){.work .v-reel1,.work .v-reel2{grid-column:1/-1;margin-top:0;rotate:0deg}}
+/* Hero photograph background: keep the existing beige palette and text layout */
+.hero{background-color:#EAD9C0;background-image:linear-gradient(90deg,#EAD9C0 0%,rgba(234,217,192,.97) 29%,rgba(234,217,192,.72) 48%,rgba(234,217,192,0) 75%),url("bg section1.jpeg");background-size:cover;background-position:right center;background-repeat:no-repeat}
+.hero .stamp{display:none}
+.hero h1 .word{display:inline-block;white-space:nowrap}
+@media(max-width:768px){.hero{background-position:68% center;background-image:linear-gradient(90deg,rgba(234,217,192,.99) 0%,rgba(234,217,192,.94) 42%,rgba(234,217,192,.7) 72%,rgba(234,217,192,.35) 100%),url("bg section1.jpeg")}}
