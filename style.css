@@ -89,3 +89,6 @@ body,header,.hero,footer{background:var(--beige);color:var(--burgundy-dark)}head
 @media(max-width:700px){#contact .contacts a .contact-icon{width:27px;height:27px}#contact .contacts a span{font-size:19px}#contact .contacts a small{font-size:14px}}
 #language-toggle{border:1px solid #5a0f1f;background:transparent;color:#5a0f1f;padding:9px 12px;font:inherit;font-size:12px;cursor:pointer}#language-toggle:hover{background:#5a0f1f;color:#e8d9c0}.v-neystory{grid-column:3/11}.work.filtered .v-neystory{grid-column:span 4}@media(max-width:700px){.v-neystory{grid-column:1/-1}#language-toggle{font-size:10px;padding:7px 8px}}
 html[dir="rtl"] body{direction:rtl}html[dir="rtl"] .hero,html[dir="rtl"] .section,html[dir="rtl"] .contact{text-align:right}html[dir="rtl"] header nav,html[dir="rtl"] .filters,html[dir="rtl"] .hero-foot{direction:rtl}html[dir="rtl"] .service-grid article{text-align:right}
+/* Pair the first two reels on the same desktop row */
+@media(min-width:701px){.work .v-reel1{grid-column:2/7;grid-row:3;margin-top:0;rotate:-2deg}.work .v-reel2{grid-column:7/12;grid-row:3;margin-top:0;rotate:2deg}}
+@media(max-width:700px){.work .v-reel1,.work .v-reel2{grid-column:1/-1;margin-top:0;rotate:0deg}}
