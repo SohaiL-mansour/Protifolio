@@ -102,3 +102,14 @@ header nav a{color:#4F0013!important}
 .hero-foot span{display:inline-block;padding:7px 10px;background:rgba(234,217,192,.94);color:#4F0013;border-radius:3px;letter-spacing:1px}
 .hero h1 .word,.hero h1 .word:last-child{margin-right:0}
 @media(max-width:700px){.hero h1 .word{margin-right:0}.hero-foot span{padding:5px 7px}}
+/* Mobile work sizing and 3D presence */
+@media(max-width:700px){
+  .work{grid-template-columns:repeat(12,minmax(0,1fr));gap:6vh 2vw}
+  .work .v-long1,.work .v-long2,.work .v-fullmotion,.work .v-webpromo,.work .v-neystory{grid-column:1/-1;width:100%;margin:0;rotate:0deg}
+  .work .v-reel1,.work .v-reel2,.work .v-reel3,.work .v-reel4{grid-column:span 6;width:100%;margin:0;rotate:0deg}
+  .work .v-reel3{rotate:-2.5deg}
+  .work .v-reel4{rotate:2.5deg}
+  .work .v-neystory .card{animation:neymarFloat 5.5s ease-in-out infinite;transform-style:preserve-3d;will-change:transform}
+  .work .v-neystory video{transform:translateZ(12px)}
+}
+@keyframes neymarFloat{0%,100%{transform:perspective(900px) rotateY(-2deg) rotateX(1deg) translateY(0)}50%{transform:perspective(900px) rotateY(2.5deg) rotateX(-1deg) translateY(-7px)}}
