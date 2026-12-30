@@ -113,3 +113,12 @@ header nav a{color:#4F0013!important}
   .work .v-neystory video{transform:translateZ(12px)}
 }
 @keyframes neymarFloat{0%,100%{transform:perspective(900px) rotateY(-2deg) rotateX(1deg) translateY(0)}50%{transform:perspective(900px) rotateY(2.5deg) rotateX(-1deg) translateY(-7px)}}
+/* Mobile: match Reel 01/02 to the existing angled reel treatment; preserve Reel 03/Chukwueze */
+@media(max-width:700px){
+  #work .work{padding-left:0;padding-right:0;row-gap:5vh}
+  #work .work .v-reel1,#work .work .v-reel3{grid-column:1/9;width:100%;margin:0;rotate:3deg}
+  #work .work .v-reel2,#work .work .v-reel4{grid-column:5/13;width:100%;margin:0;rotate:-3deg}
+  #work .work .v-neystory{grid-column:1/-1;width:100%;max-width:none;margin:4vh 0 2vh;rotate:0deg}
+  #work .work .v-neystory .card{width:100%;animation:neymarFloat 5.5s ease-in-out infinite}
+  #work .work .v-neystory video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+}
