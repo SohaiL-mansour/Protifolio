@@ -122,3 +122,10 @@ header nav a{color:#4F0013!important}
   #work .work .v-neystory .card{width:100%;animation:neymarFloat 5.5s ease-in-out infinite}
   #work .work .v-neystory video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 }
+/* Restore Reel 03/Chukwueze geometry and copy it onto Reel 01/02 */
+@media(max-width:700px){
+  #work .work{padding-left:6vw;padding-right:6vw}
+  #work .work .v-reel1,#work .work .v-reel3{grid-column:1/10;width:100%;margin-top:12vh;rotate:3deg}
+  #work .work .v-reel2,#work .work .v-reel4{grid-column:4/13;width:100%;margin-top:0;rotate:-3deg}
+  #work .work .v-neystory{grid-column:1/-1;width:calc(100% + 12vw);max-width:none;margin:4vh -6vw 2vh;rotate:0deg}
+}
